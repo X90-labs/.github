@@ -44,6 +44,8 @@ X90 Research Labs is a long-term initiative built on curiosity, scientific rigor
 
 **An open research environment for scientific discovery.**
 
+Source: [github.com/X90-labs/graph](https://github.com/X90-labs/graph) &nbsp;·&nbsp; Apache License 2.0
+
 GRAPH is a research platform designed to connect literature, scientific data, computational workflows, experiments, and artificial intelligence in a single environment, so that a question can be traced from evidence to experiment to conclusion.
 
 **Planned capabilities**
@@ -59,7 +61,8 @@ GRAPH is a research platform designed to connect literature, scientific data, co
 | | |
 | :-- | :-- |
 | Stage | Foundation. Native applications for the web, desktop, and mobile, a platform API, and computation and AI services are being laid down. No research features exist yet. |
-| Release | Planned open source. Licensing and a public repository will follow as the project matures. |
+| Source | Open source under the [Apache License 2.0](https://github.com/X90-labs/graph/blob/main/LICENSE). The repository is public and is an early foundation, not a release. |
+| Contributing | Pull requests are welcome. See the [contribution guide](https://github.com/X90-labs/graph/blob/main/CONTRIBUTING.md) and how the project is [governed](https://github.com/X90-labs/graph/blob/main/GOVERNANCE.md). |
 | Horizon | A long-term effort across artificial intelligence, biotechnology, and computational science. |
 
 <br>
@@ -96,7 +99,7 @@ The roadmap is intentionally long-term. It will change with research findings an
 
 X90 Research Labs welcomes interest from researchers, engineers, students, and open-source contributors working at the intersection of intelligence, biology, and computation.
 
-Contribution guidelines and licensing will be documented in each project as it becomes public. Until then, the best way to start a conversation is to open an issue in one of this organization's public repositories.
+The best way to start is to open an issue in [X90-labs/graph](https://github.com/X90-labs/graph/issues) describing the problem you want to solve, then follow the [contribution guide](https://github.com/X90-labs/graph/blob/main/CONTRIBUTING.md). Future projects will document their own contribution and licensing terms when they become public.
 
 <br>
 
